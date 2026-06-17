@@ -1,0 +1,30 @@
+{
+  "name": "farmerdirect",
+  "version": "1.0.0",
+  "description": "FarmDirect Malaysia is a premium, mobile-first B2B marketplace platform connecting local farmers (specifically in Cameron Highlands, Pahang, Perlis, and Perak) directly to grocery store owners, supermarkets, and restaurants. It enables direct checkout payments via Billplz FPX online banking and provides real-time notifications via the WhatsApp Business API.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elamashur/farmerdirect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elamashur/farmerdirect/issues"
+  },
+  "homepage": "https://github.com/elamashur/farmerdirect#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.108.2",
+    "axios": "^1.18.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemailer": "^9.0.0",
+    "pdfkit": "^0.19.1"
+  }
+}
